@@ -31,7 +31,7 @@ impl From<cs::cs::oracle::ExecutorFamilyDecoderData> for ExecutorFamilyDecoderDa
             rd_is_zero: value.rd_is_zero,
             funct3: value.funct3,
             funct7: value.funct7.into(),
-            opcode_family_bits: value.opcode_family_bits,
+            opcode_family_bits: value.opcode_family_bits as u8,
         }
     }
 }

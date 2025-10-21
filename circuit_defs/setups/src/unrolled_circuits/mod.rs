@@ -11,6 +11,8 @@ pub use ::load_store_word_only;
 pub use ::mul_div;
 pub use ::mul_div_unsigned;
 pub use ::shift_binary_csr;
+pub use ::shift_binary_csr_all_delegations;
+pub use ::shift_binary_csr_blake_only_delegation;
 pub use ::unified_reduced_machine;
 
 mod add_sub_lui_auipc_mop_circuit;
